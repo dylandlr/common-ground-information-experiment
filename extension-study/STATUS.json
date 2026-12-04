@@ -1,0 +1,14 @@
+{
+  "status": "complete-audited",
+  "updatedAt": "2026-12-02T20:38:25.378Z",
+  "acceptedStudy": 1440,
+  "acceptedCalibration": 12,
+  "chargedUsd": 3.1392235000000026,
+  "inFlight": 0,
+  "failed": 2,
+  "usageCovered": 1452,
+  "attempted": 1454,
+  "accepted": 1452,
+  "independentAudit": "passed",
+  "replayAudit": "passed"
+}

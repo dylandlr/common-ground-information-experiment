@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "acceptedStudy": 1440,
+  "acceptedCalibration": 12,
+  "attempts": 1454,
+  "failed": 2,
+  "reportedTokens": 3018143,
+  "accountedListPriceUsd": 3.1392235000000026,
+  "primaryDifference": 1.0833333333333333,
+  "exploratory95Interval": [
+    0.0,
+    2.5
+  ],
+  "checks": [
+    "ledger/input hash/wire settings",
+    "legal accepted actions",
+    "raw founder health and survival",
+    "independent paired bootstrap",
+    "attempt and cost ceiling"
+  ],
+  "scope": "Dynamic replay and source identities are separately checked by analyze.cjs."
+}

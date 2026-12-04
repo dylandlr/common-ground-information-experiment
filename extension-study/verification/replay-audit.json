@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "registeredSourceVerified": true,
+  "worlds": [
+    {
+      "id": "730000002-baseline",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000002-full",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000001-full",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000001-baseline",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000004-full",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000004-baseline",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000005-full",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000005-baseline",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000006-baseline",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000006-full",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000003-baseline",
+      "passed": true,
+      "accepted": 120
+    },
+    {
+      "id": "730000003-full",
+      "passed": true,
+      "accepted": 120
+    }
+  ]
+}

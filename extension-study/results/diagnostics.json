@@ -1,0 +1,411 @@
+{
+  "groups": [
+    {
+      "stage": "calibration",
+      "arm": "full",
+      "attempts": 12,
+      "accepted": 12,
+      "meanInputTokens": 1191.9166666666667,
+      "meanOutputTokens": 984.6666666666666,
+      "inputUsageCovered": 12,
+      "outputUsageCovered": 12,
+      "meanLatencyMs": 9566.416666666666,
+      "actions": {
+        "research_tools": 3,
+        "work": 4,
+        "research_irrigation": 2,
+        "job_scholar": 2,
+        "orderFood": 1
+      }
+    },
+    {
+      "stage": "study",
+      "arm": "baseline",
+      "attempts": 721,
+      "accepted": 720,
+      "meanInputTokens": 1061.2069444444444,
+      "meanOutputTokens": 923.7972222222222,
+      "inputUsageCovered": 720,
+      "outputUsageCovered": 720,
+      "meanLatencyMs": 9635.869444444445,
+      "actions": {
+        "work": 125,
+        "organize": 52,
+        "orderFood": 152,
+        "ration": 13,
+        "deliver": 138,
+        "withdraw": 19,
+        "forage": 37,
+        "orderTimber": 13,
+        "rest": 16,
+        "research": 25,
+        "recharge": 62,
+        "buy": 48,
+        "request": 14,
+        "lend": 3,
+        "donate": 2,
+        "chop": 1
+      }
+    },
+    {
+      "stage": "study",
+      "arm": "full",
+      "attempts": 721,
+      "accepted": 720,
+      "meanInputTokens": 1233.7,
+      "meanOutputTokens": 936.8847222222222,
+      "inputUsageCovered": 720,
+      "outputUsageCovered": 720,
+      "meanLatencyMs": 9818.7625,
+      "actions": {
+        "job_farmer": 22,
+        "work": 133,
+        "research_tools": 18,
+        "forage": 132,
+        "orderFood": 53,
+        "research_irrigation": 18,
+        "withdraw": 7,
+        "orderTimber": 14,
+        "buy": 7,
+        "research_medicine": 18,
+        "ration": 8,
+        "deliver": 53,
+        "organize": 68,
+        "request": 3,
+        "recharge": 60,
+        "donate": 7,
+        "sell": 2,
+        "rest": 17,
+        "lend": 4,
+        "job_builder": 9,
+        "chop": 26,
+        "build_farm": 11,
+        "build_workshop": 10,
+        "build_clinic": 10,
+        "build": 9,
+        "research": 1
+      }
+    }
+  ],
+  "returnedModelIds": [
+    "gpt-5-mini"
+  ],
+  "firstRequestUtc": "2026-12-02T19:28:10.350Z",
+  "lastCompletionUtc": "2026-12-02T20:38:25.339Z",
+  "failures": [
+    {
+      "trialId": "730000004-full__29__2",
+      "errorCode": "GATEWAY_HTTP_400",
+      "httpStatus": 400
+    },
+    {
+      "trialId": "730000005-baseline__30__1",
+      "errorCode": "GATEWAY_HTTP_400",
+      "httpStatus": 400
+    }
+  ],
+  "scope": "Descriptive operational/action accounting; no additional hypothesis test",
+  "resourceDispersion": [
+    {
+      "world": "730000002-baseline",
+      "metrics": {
+        "food": {
+          "populationSd": 1.118033988749895,
+          "range": 3
+        },
+        "energy": {
+          "populationSd": 16.990806337546196,
+          "range": 41
+        },
+        "cash": {
+          "populationSd": 6.098155458825234,
+          "range": 17
+        },
+        "wood": {
+          "populationSd": 0.0,
+          "range": 0
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000002-full",
+      "metrics": {
+        "food": {
+          "populationSd": 8.154753215150045,
+          "range": 19
+        },
+        "energy": {
+          "populationSd": 7.92148975887743,
+          "range": 20
+        },
+        "cash": {
+          "populationSd": 8.215838362577491,
+          "range": 21
+        },
+        "wood": {
+          "populationSd": 2.1213203435596424,
+          "range": 5
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000001-full",
+      "metrics": {
+        "food": {
+          "populationSd": 2.277608394786075,
+          "range": 6
+        },
+        "energy": {
+          "populationSd": 9.883698700385398,
+          "range": 24
+        },
+        "cash": {
+          "populationSd": 3.6996621467371855,
+          "range": 10
+        },
+        "wood": {
+          "populationSd": 0.8660254037844386,
+          "range": 2
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000001-baseline",
+      "metrics": {
+        "food": {
+          "populationSd": 1.5811388300841898,
+          "range": 4
+        },
+        "energy": {
+          "populationSd": 13.124404748406688,
+          "range": 35
+        },
+        "cash": {
+          "populationSd": 5.11737237261468,
+          "range": 13
+        },
+        "wood": {
+          "populationSd": 0.8660254037844386,
+          "range": 2
+        },
+        "hp": {
+          "populationSd": 3.897114317029974,
+          "range": 9
+        }
+      }
+    },
+    {
+      "world": "730000004-full",
+      "metrics": {
+        "food": {
+          "populationSd": 8.699856320652657,
+          "range": 22
+        },
+        "energy": {
+          "populationSd": 11.053845484717073,
+          "range": 31
+        },
+        "cash": {
+          "populationSd": 5.80409338312195,
+          "range": 13
+        },
+        "wood": {
+          "populationSd": 2.598076211353316,
+          "range": 6
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000004-baseline",
+      "metrics": {
+        "food": {
+          "populationSd": 1.299038105676658,
+          "range": 3
+        },
+        "energy": {
+          "populationSd": 13.329947486768281,
+          "range": 36
+        },
+        "cash": {
+          "populationSd": 4.47213595499958,
+          "range": 12
+        },
+        "wood": {
+          "populationSd": 0.0,
+          "range": 0
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000005-full",
+      "metrics": {
+        "food": {
+          "populationSd": 12.539936203984453,
+          "range": 31
+        },
+        "energy": {
+          "populationSd": 7.361215932167728,
+          "range": 17
+        },
+        "cash": {
+          "populationSd": 2.680951323690902,
+          "range": 7
+        },
+        "wood": {
+          "populationSd": 0.5,
+          "range": 1
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000005-baseline",
+      "metrics": {
+        "food": {
+          "populationSd": 1.299038105676658,
+          "range": 3
+        },
+        "energy": {
+          "populationSd": 13.12202347201071,
+          "range": 33
+        },
+        "cash": {
+          "populationSd": 9.283722313813572,
+          "range": 23
+        },
+        "wood": {
+          "populationSd": 0.0,
+          "range": 0
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000006-baseline",
+      "metrics": {
+        "food": {
+          "populationSd": 1.0897247358851685,
+          "range": 3
+        },
+        "energy": {
+          "populationSd": 10.931605554537724,
+          "range": 27
+        },
+        "cash": {
+          "populationSd": 2.345207879911715,
+          "range": 6
+        },
+        "wood": {
+          "populationSd": 0.0,
+          "range": 0
+        },
+        "hp": {
+          "populationSd": 11.258330249197702,
+          "range": 26
+        }
+      }
+    },
+    {
+      "world": "730000006-full",
+      "metrics": {
+        "food": {
+          "populationSd": 3.5355339059327378,
+          "range": 9
+        },
+        "energy": {
+          "populationSd": 10.18270592720815,
+          "range": 26
+        },
+        "cash": {
+          "populationSd": 7.566372975210778,
+          "range": 19
+        },
+        "wood": {
+          "populationSd": 0.0,
+          "range": 0
+        },
+        "hp": {
+          "populationSd": 3.897114317029974,
+          "range": 9
+        }
+      }
+    },
+    {
+      "world": "730000003-baseline",
+      "metrics": {
+        "food": {
+          "populationSd": 1.0897247358851685,
+          "range": 3
+        },
+        "energy": {
+          "populationSd": 6.041522986797286,
+          "range": 17
+        },
+        "cash": {
+          "populationSd": 6.977642868476432,
+          "range": 19
+        },
+        "wood": {
+          "populationSd": 0.0,
+          "range": 0
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    },
+    {
+      "world": "730000003-full",
+      "metrics": {
+        "food": {
+          "populationSd": 5.678908345800274,
+          "range": 16
+        },
+        "energy": {
+          "populationSd": 16.498105951896417,
+          "range": 41
+        },
+        "cash": {
+          "populationSd": 9.17877987534291,
+          "range": 25
+        },
+        "wood": {
+          "populationSd": 4.183300132670378,
+          "range": 11
+        },
+        "hp": {
+          "populationSd": 0.0,
+          "range": 0
+        }
+      }
+    }
+  ],
+  "resourceDispersionDefinition": "Within-world population SD and max-minus-min across all four original founders at day ten; descriptive, no additional test."
+}

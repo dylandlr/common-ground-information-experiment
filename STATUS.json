@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-02T20:45:26.601195+00:00",
+  "status": "complete",
+  "mode": "--study",
+  "accepted": 288,
+  "planned": 288,
+  "invocationCalls": 288,
+  "acceptedStudy": 288,
+  "acceptedCalibration": 12,
+  "preservedPilotCalls": 18,
+  "totalAttempts": 318,
+  "failedAttempts": 0,
+  "unresolvedAttempts": 0,
+  "independentAudit": "passed",
+  "report": "results/summary.json",
+  "extension": {
+    "status": "complete-audited",
+    "pilotWorlds": 96,
+    "acceptedStudy": 1440,
+    "acceptedCalibration": 12,
+    "totalAttempts": 1454,
+    "failedAttempts": 2,
+    "unresolvedAttempts": 0,
+    "accountedListPriceUsd": 3.1392235000000026,
+    "guide": "extension-study/README.md",
+    "report": "extension-study/results/summary.json"
+  }
+}

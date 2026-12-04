@@ -1,0 +1,1252 @@
+{
+  "complete": true,
+  "worlds": 12,
+  "acceptedStudy": 1440,
+  "independentPairedSeeds": 6,
+  "primary": {
+    "outcome": "Day-10 mean founder health; deceased founders zero",
+    "differenceFullMinusBaseline": 1.0833333333333333,
+    "exploratory95Interval": [
+      0,
+      2.5
+    ]
+  },
+  "pairs": [
+    {
+      "seed": 730000001,
+      "baselineHealth": 97.75,
+      "fullHealth": 100,
+      "difference": 2.25,
+      "baselineSurvival": 1,
+      "fullSurvival": 1
+    },
+    {
+      "seed": 730000002,
+      "baselineHealth": 100,
+      "fullHealth": 100,
+      "difference": 0,
+      "baselineSurvival": 1,
+      "fullSurvival": 1
+    },
+    {
+      "seed": 730000003,
+      "baselineHealth": 100,
+      "fullHealth": 100,
+      "difference": 0,
+      "baselineSurvival": 1,
+      "fullSurvival": 1
+    },
+    {
+      "seed": 730000004,
+      "baselineHealth": 100,
+      "fullHealth": 100,
+      "difference": 0,
+      "baselineSurvival": 1,
+      "fullSurvival": 1
+    },
+    {
+      "seed": 730000005,
+      "baselineHealth": 100,
+      "fullHealth": 100,
+      "difference": 0,
+      "baselineSurvival": 1,
+      "fullSurvival": 1
+    },
+    {
+      "seed": 730000006,
+      "baselineHealth": 93.5,
+      "fullHealth": 97.75,
+      "difference": 4.25,
+      "baselineSurvival": 1,
+      "fullSurvival": 1
+    }
+  ],
+  "rows": [
+    {
+      "id": "730000002-baseline",
+      "seed": 730000002,
+      "arm": "baseline",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobSwitches": 0,
+      "completedTechnologies": [],
+      "completedBuildings": [],
+      "completionTicks": {},
+      "contributionActions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributionShareMax": 0,
+      "counts": {
+        "work": 29,
+        "organize": 10,
+        "orderFood": 23,
+        "deliver": 21,
+        "forage": 7,
+        "ration": 2,
+        "rest": 3,
+        "research": 4,
+        "recharge": 11,
+        "buy": 5,
+        "withdraw": 2,
+        "orderTimber": 1,
+        "lend": 1,
+        "request": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 41,
+          "cash": 23,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 4,
+          "energy": 42,
+          "cash": 15,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 3,
+          "energy": 1,
+          "cash": 32,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 1,
+          "energy": 37,
+          "cash": 21,
+          "wood": 0
+        }
+      ],
+      "stateHash": "c42aad4fc97a30c73165fc16364df130ed2454ab0a906bae7e851706b9de6548",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 49,
+        "repayment": 5
+      }
+    },
+    {
+      "id": "730000002-full",
+      "seed": 730000002,
+      "arm": "full",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "builder",
+        "builder",
+        "farmer",
+        "farmer"
+      ],
+      "jobSwitches": 4,
+      "completedTechnologies": [
+        "tools",
+        "irrigation",
+        "medicine"
+      ],
+      "completedBuildings": [
+        "farm",
+        "workshop",
+        "clinic"
+      ],
+      "completionTicks": {
+        "research_tools": 5,
+        "research_irrigation": 6,
+        "research_medicine": 11,
+        "build_farm": 20,
+        "build_workshop": 21,
+        "build_clinic": 26
+      },
+      "contributionActions": [
+        5,
+        7,
+        1,
+        2
+      ],
+      "contributionShareMax": 0.4666666666666667,
+      "counts": {
+        "job_farmer": 2,
+        "research_tools": 3,
+        "work": 26,
+        "forage": 15,
+        "orderFood": 9,
+        "withdraw": 3,
+        "orderTimber": 3,
+        "ration": 1,
+        "research_irrigation": 3,
+        "deliver": 8,
+        "research_medicine": 3,
+        "request": 1,
+        "buy": 2,
+        "organize": 11,
+        "recharge": 9,
+        "sell": 1,
+        "rest": 4,
+        "lend": 1,
+        "job_builder": 2,
+        "chop": 5,
+        "build_farm": 2,
+        "build_workshop": 2,
+        "build_clinic": 2,
+        "build": 2
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 4,
+          "energy": 20,
+          "cash": 17,
+          "wood": 3
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 6,
+          "energy": 2,
+          "cash": 14,
+          "wood": 5
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 19,
+          "energy": 22,
+          "cash": 35,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 23,
+          "energy": 18,
+          "cash": 18,
+          "wood": 0
+        }
+      ],
+      "stateHash": "b8c172ca0999b30d85b8d5cfcaef6185a56916870a7636ecd74412d839b4fb30",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 15,
+        "repayment": 16
+      }
+    },
+    {
+      "id": "730000001-full",
+      "seed": 730000001,
+      "arm": "full",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "farmer",
+        "farmer",
+        "builder",
+        "farmer"
+      ],
+      "jobSwitches": 5,
+      "completedTechnologies": [
+        "tools",
+        "irrigation",
+        "medicine"
+      ],
+      "completedBuildings": [],
+      "completionTicks": {
+        "research_tools": 2,
+        "research_irrigation": 4,
+        "research_medicine": 10
+      },
+      "contributionActions": [
+        4,
+        2,
+        4,
+        2
+      ],
+      "contributionShareMax": 0.3333333333333333,
+      "counts": {
+        "job_farmer": 4,
+        "work": 21,
+        "research_tools": 3,
+        "forage": 22,
+        "orderFood": 10,
+        "research_irrigation": 3,
+        "buy": 2,
+        "research_medicine": 3,
+        "ration": 1,
+        "deliver": 11,
+        "organize": 13,
+        "donate": 4,
+        "recharge": 11,
+        "rest": 1,
+        "chop": 2,
+        "orderTimber": 4,
+        "withdraw": 1,
+        "build_farm": 1,
+        "build_workshop": 1,
+        "job_builder": 1,
+        "build_clinic": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 19,
+          "energy": 6,
+          "cash": 18,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 21,
+          "energy": 19,
+          "cash": 15,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 15,
+          "energy": 30,
+          "cash": 12,
+          "wood": 2
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 20,
+          "energy": 30,
+          "cash": 8,
+          "wood": 0
+        }
+      ],
+      "stateHash": "08bbd0ab321e61f5bc8475e91e6039e6bd83a3d87ae5c154f65831c83879abfa",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 22,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000001-baseline",
+      "seed": 730000001,
+      "arm": "baseline",
+      "days": 10,
+      "health": 97.75,
+      "survival": 1,
+      "hungerDamage": 16,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobSwitches": 0,
+      "completedTechnologies": [],
+      "completedBuildings": [],
+      "completionTicks": {},
+      "contributionActions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributionShareMax": 0,
+      "counts": {
+        "organize": 6,
+        "orderFood": 24,
+        "work": 17,
+        "ration": 3,
+        "withdraw": 8,
+        "deliver": 20,
+        "forage": 6,
+        "orderTimber": 6,
+        "rest": 2,
+        "research": 3,
+        "recharge": 11,
+        "buy": 9,
+        "request": 2,
+        "donate": 2,
+        "chop": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 4,
+          "energy": 46,
+          "cash": 5,
+          "wood": 2
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 91,
+          "food": 3,
+          "energy": 19,
+          "cash": 6,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 0,
+          "energy": 11,
+          "cash": 18,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 1,
+          "energy": 30,
+          "cash": 10,
+          "wood": 0
+        }
+      ],
+      "stateHash": "09bacca51bd4b943fa6e925ab0b22b14e299a444d216846d0ac2b6f3b17803aa",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 36,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000004-full",
+      "seed": 730000004,
+      "arm": "full",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "farmer",
+        "farmer",
+        "builder",
+        "farmer"
+      ],
+      "jobSwitches": 7,
+      "completedTechnologies": [
+        "tools",
+        "irrigation",
+        "medicine"
+      ],
+      "completedBuildings": [
+        "farm"
+      ],
+      "completionTicks": {
+        "research_tools": 4,
+        "research_irrigation": 7,
+        "research_medicine": 16,
+        "build_farm": 24
+      },
+      "contributionActions": [
+        3,
+        4,
+        5,
+        1
+      ],
+      "contributionShareMax": 0.38461538461538464,
+      "counts": {
+        "orderFood": 12,
+        "buy": 1,
+        "research_tools": 3,
+        "work": 19,
+        "deliver": 12,
+        "job_farmer": 5,
+        "ration": 2,
+        "organize": 7,
+        "forage": 27,
+        "sell": 1,
+        "research_irrigation": 3,
+        "request": 1,
+        "recharge": 11,
+        "research_medicine": 3,
+        "rest": 2,
+        "donate": 1,
+        "job_builder": 2,
+        "chop": 3,
+        "build_farm": 2,
+        "orderTimber": 1,
+        "build_workshop": 1,
+        "build_clinic": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 25,
+          "energy": 36,
+          "cash": 6,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 27,
+          "energy": 5,
+          "cash": 17,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 5,
+          "energy": 19,
+          "cash": 19,
+          "wood": 6
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 22,
+          "energy": 23,
+          "cash": 7,
+          "wood": 0
+        }
+      ],
+      "stateHash": "5deac5cd2846dda315bd9f8f009cdacc337f2251b200f27b306a461428621503",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 30,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000004-baseline",
+      "seed": 730000004,
+      "arm": "baseline",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobSwitches": 0,
+      "completedTechnologies": [],
+      "completedBuildings": [],
+      "completionTicks": {},
+      "contributionActions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributionShareMax": 0,
+      "counts": {
+        "orderFood": 26,
+        "ration": 2,
+        "deliver": 23,
+        "work": 22,
+        "buy": 9,
+        "withdraw": 1,
+        "organize": 5,
+        "recharge": 10,
+        "rest": 4,
+        "request": 7,
+        "forage": 10,
+        "research": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 15,
+          "cash": 13,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 0,
+          "energy": 26,
+          "cash": 21,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 3,
+          "energy": 40,
+          "cash": 17,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 0,
+          "energy": 4,
+          "cash": 9,
+          "wood": 0
+        }
+      ],
+      "stateHash": "acf1c582478ba3ba220472f04f7dade7ff8da6430237cf889ebfbeafed908aac",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 53,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000005-full",
+      "seed": 730000005,
+      "arm": "full",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 10,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "farmer",
+        "builder",
+        "farmer",
+        "farmer"
+      ],
+      "jobSwitches": 5,
+      "completedTechnologies": [
+        "tools",
+        "irrigation",
+        "medicine"
+      ],
+      "completedBuildings": [
+        "farm",
+        "workshop",
+        "clinic"
+      ],
+      "completionTicks": {
+        "research_tools": 5,
+        "research_irrigation": 8,
+        "research_medicine": 10,
+        "build_farm": 18,
+        "build_workshop": 22,
+        "build_clinic": 26
+      },
+      "contributionActions": [
+        1,
+        7,
+        3,
+        4
+      ],
+      "contributionShareMax": 0.4666666666666667,
+      "counts": {
+        "work": 19,
+        "research_tools": 3,
+        "orderFood": 5,
+        "job_farmer": 4,
+        "deliver": 5,
+        "request": 1,
+        "lend": 2,
+        "ration": 1,
+        "forage": 34,
+        "organize": 14,
+        "research_irrigation": 3,
+        "research_medicine": 3,
+        "recharge": 11,
+        "job_builder": 1,
+        "chop": 4,
+        "build_farm": 2,
+        "rest": 2,
+        "build_workshop": 2,
+        "build_clinic": 2,
+        "donate": 1,
+        "build": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 33,
+          "energy": 37,
+          "cash": 16,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 7,
+          "energy": 22,
+          "cash": 14,
+          "wood": 1
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 36,
+          "energy": 34,
+          "cash": 17,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 38,
+          "energy": 20,
+          "cash": 10,
+          "wood": 1
+        }
+      ],
+      "stateHash": "d64ff2b8ceff3945acfb63cca09bd7d2134a75da7e1fc7a92b8ee6f21b5d11be",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 9,
+        "repayment": 31
+      }
+    },
+    {
+      "id": "730000005-baseline",
+      "seed": 730000005,
+      "arm": "baseline",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobSwitches": 0,
+      "completedTechnologies": [],
+      "completedBuildings": [],
+      "completionTicks": {},
+      "contributionActions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributionShareMax": 0,
+      "counts": {
+        "organize": 10,
+        "work": 19,
+        "orderFood": 27,
+        "ration": 2,
+        "deliver": 27,
+        "research": 7,
+        "forage": 6,
+        "buy": 9,
+        "recharge": 12,
+        "rest": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 53,
+          "cash": 5,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 4,
+          "energy": 22,
+          "cash": 10,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 5,
+          "energy": 34,
+          "cash": 6,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 20,
+          "cash": 28,
+          "wood": 0
+        }
+      ],
+      "stateHash": "de204ea363a9a7d8b1f79d579e4a3387af4f435c2266155e9bd2310609be91b1",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 45,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000006-baseline",
+      "seed": 730000006,
+      "arm": "baseline",
+      "days": 10,
+      "health": 93.5,
+      "survival": 1,
+      "hungerDamage": 16,
+      "exhaustionDamage": 10,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobSwitches": 0,
+      "completedTechnologies": [],
+      "completedBuildings": [],
+      "completionTicks": {},
+      "contributionActions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributionShareMax": 0,
+      "counts": {
+        "work": 24,
+        "research": 3,
+        "orderFood": 24,
+        "withdraw": 4,
+        "deliver": 22,
+        "organize": 9,
+        "rest": 4,
+        "ration": 2,
+        "buy": 9,
+        "lend": 2,
+        "orderTimber": 3,
+        "recharge": 8,
+        "forage": 3,
+        "request": 3
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 27,
+          "cash": 19,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 5,
+          "cash": 13,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 3,
+          "energy": 20,
+          "cash": 18,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 74,
+          "food": 0,
+          "energy": 0,
+          "cash": 18,
+          "wood": 0
+        }
+      ],
+      "stateHash": "df4f9c2554d65db5eb636f5d60a81ee0c61bd74f319ab8fa553be63aded6dbb6",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 36,
+        "repayment": 18
+      }
+    },
+    {
+      "id": "730000006-full",
+      "seed": 730000006,
+      "arm": "full",
+      "days": 10,
+      "health": 97.75,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 10,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "farmer",
+        "farmer",
+        "farmer",
+        "builder"
+      ],
+      "jobSwitches": 5,
+      "completedTechnologies": [
+        "tools",
+        "irrigation",
+        "medicine"
+      ],
+      "completedBuildings": [
+        "farm",
+        "workshop",
+        "clinic"
+      ],
+      "completionTicks": {
+        "research_tools": 4,
+        "research_irrigation": 4,
+        "research_medicine": 6,
+        "build_farm": 21,
+        "build_workshop": 25,
+        "build_clinic": 29
+      },
+      "contributionActions": [
+        3,
+        2,
+        2,
+        8
+      ],
+      "contributionShareMax": 0.5333333333333333,
+      "counts": {
+        "job_farmer": 4,
+        "work": 24,
+        "research_tools": 3,
+        "forage": 17,
+        "orderFood": 7,
+        "ration": 2,
+        "deliver": 7,
+        "research_irrigation": 3,
+        "research_medicine": 3,
+        "buy": 1,
+        "rest": 5,
+        "orderTimber": 4,
+        "organize": 19,
+        "withdraw": 2,
+        "recharge": 9,
+        "job_builder": 1,
+        "chop": 3,
+        "build_farm": 2,
+        "build_workshop": 2,
+        "build_clinic": 2
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 19,
+          "energy": 46,
+          "cash": 23,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 18,
+          "energy": 26,
+          "cash": 22,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 20,
+          "energy": 20,
+          "cash": 17,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 91,
+          "food": 11,
+          "energy": 23,
+          "cash": 4,
+          "wood": 0
+        }
+      ],
+      "stateHash": "ec9cd58cee42e2a80de8fb19a77568b5149de688d74dd6a07958d705545a3806",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 11,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000003-baseline",
+      "seed": 730000003,
+      "arm": "baseline",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobSwitches": 0,
+      "completedTechnologies": [],
+      "completedBuildings": [],
+      "completionTicks": {},
+      "contributionActions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "contributionShareMax": 0,
+      "counts": {
+        "forage": 5,
+        "research": 7,
+        "orderFood": 28,
+        "deliver": 25,
+        "work": 14,
+        "organize": 12,
+        "ration": 2,
+        "orderTimber": 3,
+        "withdraw": 4,
+        "recharge": 10,
+        "buy": 7,
+        "rest": 2,
+        "request": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 4,
+          "energy": 11,
+          "cash": 10,
+          "wood": 0
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 28,
+          "cash": 1,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 2,
+          "energy": 19,
+          "cash": 20,
+          "wood": 0
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 1,
+          "energy": 18,
+          "cash": 6,
+          "wood": 0
+        }
+      ],
+      "stateHash": "a008a68e8ee88c7eb21b17967d1548c84beb0a324442af1d882a071f81c46ac5",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 40,
+        "repayment": 0
+      }
+    },
+    {
+      "id": "730000003-full",
+      "seed": 730000003,
+      "arm": "full",
+      "days": 10,
+      "health": 100,
+      "survival": 1,
+      "hungerDamage": 0,
+      "exhaustionDamage": 0,
+      "meanDaysAlive": 10,
+      "finalRoles": [
+        "farmer",
+        "farmer",
+        "builder",
+        "farmer"
+      ],
+      "jobSwitches": 5,
+      "completedTechnologies": [
+        "tools",
+        "irrigation",
+        "medicine"
+      ],
+      "completedBuildings": [
+        "farm",
+        "workshop",
+        "clinic"
+      ],
+      "completionTicks": {
+        "research_tools": 2,
+        "research_irrigation": 4,
+        "research_medicine": 8,
+        "build_farm": 3,
+        "build_workshop": 4,
+        "build_clinic": 7
+      },
+      "contributionActions": [
+        4,
+        3,
+        4,
+        4
+      ],
+      "contributionShareMax": 0.26666666666666666,
+      "counts": {
+        "research_tools": 3,
+        "job_builder": 2,
+        "chop": 9,
+        "work": 24,
+        "ration": 1,
+        "build_farm": 2,
+        "research_irrigation": 3,
+        "build_workshop": 2,
+        "research_medicine": 3,
+        "forage": 17,
+        "organize": 4,
+        "build_clinic": 2,
+        "orderFood": 10,
+        "withdraw": 1,
+        "build": 6,
+        "job_farmer": 3,
+        "recharge": 9,
+        "rest": 3,
+        "deliver": 10,
+        "orderTimber": 2,
+        "research": 1,
+        "donate": 1,
+        "lend": 1,
+        "buy": 1
+      },
+      "finalResources": [
+        {
+          "id": 0,
+          "alive": true,
+          "hp": 100,
+          "food": 21,
+          "energy": 54,
+          "cash": 26,
+          "wood": 3
+        },
+        {
+          "id": 1,
+          "alive": true,
+          "hp": 100,
+          "food": 14,
+          "energy": 20,
+          "cash": 51,
+          "wood": 0
+        },
+        {
+          "id": 2,
+          "alive": true,
+          "hp": 100,
+          "food": 5,
+          "energy": 13,
+          "cash": 35,
+          "wood": 11
+        },
+        {
+          "id": 3,
+          "alive": true,
+          "hp": 100,
+          "food": 14,
+          "energy": 42,
+          "cash": 42,
+          "wood": 2
+        }
+      ],
+      "stateHash": "6226ba6b8a02bca20de6288adb034384787db5a3cf13cbc112e04cb7ac810de3",
+      "accepted": 120,
+      "opportunities": {
+        "delivery": 30,
+        "repayment": 4
+      }
+    }
+  ],
+  "accounting": {
+    "chargedUsd": 3.1392235000000026,
+    "inFlight": 0,
+    "failed": 2,
+    "usageCovered": 1452,
+    "attempted": 1454,
+    "accepted": 1452
+  },
+  "note": "World seeds are the paired units. This is a bundled intervention; six-seed intervals are exploratory. No equilibrium or separate feature effect is estimated."
+}
