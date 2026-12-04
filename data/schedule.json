@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-03__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-03__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-02__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-02__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-02__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-02__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-06__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-06__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-01__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-01__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-06__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-06__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-01__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-01__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-07__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-07__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-08__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-08__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-05__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-05__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-06__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-06__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-02__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-02__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-03__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-03__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-07__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-07__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-05__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-05__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-06__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-06__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-07__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-07__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-02__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-02__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-03__gpt-5-mini__1__original"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-03__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-03__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-03__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-02__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-02__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-01__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-01__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-08__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-08__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-02__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-02__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-02__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-02__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-04__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-04__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-03__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-03__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-04__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-04__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-07__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-07__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-08__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-08__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-04__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-04__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-08__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-08__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-07__gpt-5-mini__1__original"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-07__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-02__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-02__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-05__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-05__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-01__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-01__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-07__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-07__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-08__gpt-5-mini__2__original"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-08__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-01__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-01__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-02__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-02__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-05__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-05__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-03__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-03__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-04__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-04__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-06__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-06__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-02__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-02__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-08__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-08__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-08__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-08__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-05__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-05__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-03__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-03__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-01__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-01__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-07__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-07__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-04__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-04__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-07__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-07__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-04__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-04__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-08__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-08__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-06__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-06__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-02__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-02__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-05__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-05__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-08__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-08__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-05__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-05__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-01__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-01__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-05__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-05__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-07__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-07__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-06__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-06__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-05__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-05__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-07__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-07__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-02__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-02__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-06__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-06__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-08__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-08__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-07__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-07__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-03__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-03__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-01__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-01__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-03__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-03__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-06__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-06__gpt-5-mini__1__original"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-03__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-03__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-01__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-01__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-05__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-05__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-05__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-05__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-07__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-07",
+    "file": "data/states/food-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-07__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-05__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-05__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-03__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-03__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-02__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "energy-risk-02",
+    "file": "data/states/energy-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-02__gpt-5-mini__2__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-01__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-01__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-05__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-05__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-07__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-07__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-04__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-04__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-08__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-08__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-08__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-08__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-04__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-04__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-04__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-04__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-07__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-07__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-07__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-07",
+    "file": "data/states/safe-exchange-07.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-07__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-04__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-04__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-07__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-07__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-06__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-06__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-07__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-07__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-04__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-04__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-06__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-06__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-02__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-02__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-03__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-03__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-01__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-01__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-05__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-05__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-03__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-03__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-04__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-04__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-08__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-08__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-06__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-06__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-01__gpt-5-mini__1__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-01__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-03__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-03__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-08__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "food-risk-08",
+    "file": "data/states/food-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-08__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-01__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-01__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-03__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-03",
+    "file": "data/states/energy-risk-03.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-03__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-08__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-08__gpt-5-mini__0__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-06__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-06__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "safe-exchange-04__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "safe-exchange-04__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-02__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-02__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-05__gpt-5-mini__2__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-05__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-04__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-04__gpt-5-mini__0__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-07__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-07",
+    "file": "data/states/energy-risk-07.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-07__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-06__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-06__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-01__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-01__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-02__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-02",
+    "file": "data/states/safe-exchange-02.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-02__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-02__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-02__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-01__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-01",
+    "file": "data/states/safe-exchange-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-01__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-08__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-08__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "energy-risk-01__gpt-5-mini__0__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "gpt-5-mini",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "energy-risk-01__gpt-5-mini__0__original"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-01__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-01",
+    "file": "data/states/food-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-01__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-04__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-04__gpt-5-mini__1__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-06__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-06",
+    "file": "data/states/safe-exchange-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-06__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-08__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-08",
+    "file": "data/states/energy-risk-08.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-08__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-08__gpt-5-mini__1__original"
+  },
+  {
+    "id": "safe-exchange-08",
+    "file": "data/states/safe-exchange-08.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-08__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-03__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-03__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-03__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "safe-exchange-03",
+    "file": "data/states/safe-exchange-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-03__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-06__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-06__gpt-5-mini__2__original"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-05__gpt-5-mini__1__original"
+  },
+  {
+    "id": "energy-risk-05",
+    "file": "data/states/energy-risk-05.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-05__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "energy-risk-01__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "energy-risk-01",
+    "file": "data/states/energy-risk-01.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "energy-risk-01__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "food-risk-03__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "food-risk-03",
+    "file": "data/states/food-risk-03.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "food-risk-03__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-06__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-06",
+    "file": "data/states/energy-risk-06.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-06__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-05__claude-haiku-4-5__2__original"
+  },
+  {
+    "id": "food-risk-05",
+    "file": "data/states/food-risk-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-05__claude-haiku-4-5__2__explicit"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-04__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-04",
+    "file": "data/states/food-risk-04.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-04__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "explicit",
+    "trialId": "food-risk-06__gpt-5-mini__2__explicit"
+  },
+  {
+    "id": "food-risk-06",
+    "file": "data/states/food-risk-06.json",
+    "model": "gpt-5-mini",
+    "rep": 2,
+    "condition": "original",
+    "trialId": "food-risk-06__gpt-5-mini__2__original"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "explicit",
+    "trialId": "safe-exchange-04__claude-haiku-4-5__0__explicit"
+  },
+  {
+    "id": "safe-exchange-04",
+    "file": "data/states/safe-exchange-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 0,
+    "condition": "original",
+    "trialId": "safe-exchange-04__claude-haiku-4-5__0__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "food-risk-02__gpt-5-mini__1__original"
+  },
+  {
+    "id": "food-risk-02",
+    "file": "data/states/food-risk-02.json",
+    "model": "gpt-5-mini",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "food-risk-02__gpt-5-mini__1__explicit"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "safe-exchange-05__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "safe-exchange-05",
+    "file": "data/states/safe-exchange-05.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "safe-exchange-05__claude-haiku-4-5__1__explicit"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "original",
+    "trialId": "energy-risk-04__claude-haiku-4-5__1__original"
+  },
+  {
+    "id": "energy-risk-04",
+    "file": "data/states/energy-risk-04.json",
+    "model": "claude-haiku-4-5",
+    "rep": 1,
+    "condition": "explicit",
+    "trialId": "energy-risk-04__claude-haiku-4-5__1__explicit"
+  }
+]

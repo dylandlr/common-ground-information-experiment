@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checkedStates": 24,
+  "checkedBranches": 458,
+  "scheduledTrials": 288,
+  "checks": [
+    "legal-history replay",
+    "paired-observation identity",
+    "analytic deprivation cross-check",
+    "state immutability",
+    "schedule balance",
+    "balanced condition order within model and stratum",
+    "synthetic known-effect analysis",
+    "missing-outcome suppression",
+    "duplicate rejection",
+    "provenance rejection"
+  ]
+}
