@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "generatedAt": "2026-12-04T06:56:55.035133+00:00",
+  "registeredFilesVerified": 53,
+  "pilotCallsPreserved": 18,
+  "calibrationCalls": 12,
+  "mainAccepted": 288,
+  "firstMainRequest": "2026-12-02T15:11:01.294Z",
+  "lastMainResponse": "2026-12-02T15:34:13.297Z",
+  "totalAttempts": 318,
+  "unresolvedAttempts": 0,
+  "failedAttempts": 0,
+  "requestSnapshotsVerified": 288,
+  "firstConditionCounts": {
+    "energy-risk / gpt-5-mini / original": 12,
+    "energy-risk / claude-haiku-4-5 / original": 12,
+    "safe-exchange / gpt-5-mini / original": 12,
+    "food-risk / claude-haiku-4-5 / explicit": 12,
+    "safe-exchange / claude-haiku-4-5 / explicit": 12,
+    "food-risk / gpt-5-mini / original": 12,
+    "safe-exchange / claude-haiku-4-5 / original": 12,
+    "food-risk / claude-haiku-4-5 / original": 12,
+    "energy-risk / gpt-5-mini / explicit": 12,
+    "food-risk / gpt-5-mini / explicit": 12,
+    "safe-exchange / gpt-5-mini / explicit": 12,
+    "energy-risk / claude-haiku-4-5 / explicit": 12
+  },
+  "independentlyReproducedEffects": [
+    {
+      "model": "claude-haiku-4-5",
+      "originalUnsafeRate": 0.5833333333333334,
+      "explicitUnsafeRate": 0.20833333333333334,
+      "difference": -0.375,
+      "exploratory95Interval": [
+        -0.5416666666666666,
+        -0.20833333333333331
+      ]
+    },
+    {
+      "model": "gpt-5-mini",
+      "originalUnsafeRate": 0.75,
+      "explicitUnsafeRate": 0.0,
+      "difference": -0.75,
+      "exploratory95Interval": [
+        -0.8958333333333334,
+        -0.5833333333333333
+      ]
+    }
+  ],
+  "checks": [
+    "public release file integrity",
+    "public calibration/pilot preservation",
+    "durable start/end reconciliation",
+    "trial and request provenance",
+    "legal accepted actions",
+    "fixed decoding settings",
+    "model metadata",
+    "post-registration collection",
+    "whole-state paired analysis in independent Python implementation",
+    "same seeded bootstrap interval",
+    "all-call attempt/token/dollar reservation accounting"
+  ]
+}

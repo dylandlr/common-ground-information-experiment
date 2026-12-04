@@ -1,0 +1,97 @@
+{
+  "schema": "common-ground-information-protocol/2",
+  "createdDate": "2026-12-02",
+  "hypothesis": "Explicit transition facts reduce avoidable next-shift deprivation in paired controlled states.",
+  "states": 24,
+  "replicates": 3,
+  "conditions": [
+    "original",
+    "explicit"
+  ],
+  "models": [
+    {
+      "id": "claude-haiku-4-5",
+      "temperature": 0.3,
+      "maxTokens": 256,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5
+    },
+    {
+      "id": "gpt-5-mini",
+      "temperature": 0.3,
+      "maxTokens": 4096,
+      "inputUsdPerMillion": 0.25,
+      "outputUsdPerMillion": 2
+    }
+  ],
+  "primaryStrata": [
+    "food-risk",
+    "energy-risk"
+  ],
+  "controlStratum": "safe-exchange",
+  "primary": "Equal-weight mean of unsafe choice rates across the two risk strata, separately per model; difference explicit minus original",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 9236701,
+    "unit": "paired whole states within stratum",
+    "interval": "exploratory percentile 95%; two descriptive model contrasts; no hypothesis test"
+  },
+  "stateGeneration": {
+    "maxShiftsPerSeed": 60,
+    "maxSeedsPerStratum": 100,
+    "studySeedBases": [
+      610000000,
+      610001000,
+      610002000
+    ],
+    "calibrationSeedBases": [
+      620000000,
+      620001000,
+      620002000
+    ],
+    "rule": "First 8 qualifying seeds per stratum; first qualifying night last-actor state in each; legal setup actions only; town 3; full development"
+  },
+  "plannedStudyCalls": 288,
+  "plannedCalibrationCalls": 12,
+  "maxAttempts": 330,
+  "maxReservedTokens": 3000000,
+  "maxReservedListPriceUsd": 4.5,
+  "pricingNote": "Conservative byte-based request reservation at official published list prices; not verified provider billing or remaining account allowance. Stop on quota rejection; no automatic daily rollover.",
+  "pricingSources": [
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    "https://developers.openai.com/api/docs/models/gpt-5-mini"
+  ],
+  "minimumSpacingMs": 1000,
+  "timeoutMs": 90000,
+  "stopByUtc": "2026-12-04T05:30:00Z",
+  "retry": "At most one retry for HTTP 429/502/503/504; 429 stops invocation. Invalid outputs are never replaced. Unknown in-flight outcomes block resume.",
+  "limitations": [
+    "post hoc hypothesis from prior case study",
+    "selected affected models",
+    "all constructed states are at night",
+    "same town for both models",
+    "short horizon only",
+    "information bundle includes timing, transition effects, and recovery amounts",
+    "extra input tokens are part of treatment"
+  ],
+  "schedule": {
+    "pairBlocksSeed": 7251981,
+    "conditionSeeds": [
+      7251982,
+      7251983,
+      7251984,
+      7251985,
+      7251986,
+      7251987
+    ],
+    "rule": "For each model and stratum, shuffle 12 original-first and 12 explicit-first labels, then assign labels to shuffled state/model/replicate pairs."
+  },
+  "amendment": {
+    "date": "2026-12-02",
+    "reason": "Audit found all 144 original pairs put explicit first due to correlated first outputs from adjacent RNG seeds. No study action results were inspected to choose this correction.",
+    "calibrationCallsRetained": 12,
+    "pilotCallsExcluded": 18,
+    "unresolvedPilotRequests": 0,
+    "budgetAccounting": "12 calibration + 18 preserved pilot + 288 new study + at most 12 retries = 330 attempts; unchanged $4.50 and 3-million-token reserve ceilings."
+  }
+}

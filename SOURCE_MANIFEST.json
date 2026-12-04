@@ -1,0 +1,16 @@
+{
+  "files": {
+    "check-exchanges.cjs": "97a58c746b47d456a804e6e01e31f184aa1a0adee961a46354a36ffa8e122900",
+    "check-growth.cjs": "e1c7f1c0af9ed76fbf1444482b21574b1c7daa58ba186b42ffe54f82364191a7",
+    "check.cjs": "7986872c67b553fa9556f5d28a0b6705a4c63263144ebed5a370cb56dd9be6ed",
+    "engine.js": "3cc292e58d7ff8c7a73fbb7612ff4d440e615a9292bffeb91a2f4acd995883d6",
+    "four-model-day1.json": "c5f48e40329b89cdc62d58ab92c6e0f00b2d2e273f0238600a09c74b5bca697f",
+    "growth.js": "50edb586a46a295ebfe2fc8725608cd3f4edd699aec176a85dcef1766d3351c5",
+    "ledger.js": "8061b8cba449ecaa1bbbb18f7e7b350c9aa409f31f3c939eab60c6d2ebaf7949",
+    "llm/check-gateway.cjs": "fca0ae9ef8311a834b9468bee442d37998b7c84521d27e1766f43e9603a2a084",
+    "llm/gateway.cjs": "4fc493e773ee0d8dd16ad5ada9e6d2d7448e5ebfcecf718190958cb687bd923a",
+    "replay.js": "18f4ea1cdc69f5cd855dae3f7ada77447c150af715f7ee382d4d1e59158d7710",
+    "run.cjs": "aabce2f1d0fddcc81b02cbce77247ff726898bb610e2a01872ba0460f2e4cb4e"
+  },
+  "scope": "Source integrity for the public simulation release."
+}
