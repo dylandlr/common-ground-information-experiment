@@ -1,0 +1,182 @@
+[
+  {
+    "id": "730000002-baseline",
+    "seed": 730000002,
+    "arm": "baseline",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": false,
+      "jobs": false,
+      "buildings": false
+    },
+    "maxDecisions": 120,
+    "order": 1
+  },
+  {
+    "id": "730000002-full",
+    "seed": 730000002,
+    "arm": "full",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "maxDecisions": 120,
+    "order": 2
+  },
+  {
+    "id": "730000001-full",
+    "seed": 730000001,
+    "arm": "full",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "maxDecisions": 120,
+    "order": 3
+  },
+  {
+    "id": "730000001-baseline",
+    "seed": 730000001,
+    "arm": "baseline",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": false,
+      "jobs": false,
+      "buildings": false
+    },
+    "maxDecisions": 120,
+    "order": 4
+  },
+  {
+    "id": "730000004-full",
+    "seed": 730000004,
+    "arm": "full",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "maxDecisions": 120,
+    "order": 5
+  },
+  {
+    "id": "730000004-baseline",
+    "seed": 730000004,
+    "arm": "baseline",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": false,
+      "jobs": false,
+      "buildings": false
+    },
+    "maxDecisions": 120,
+    "order": 6
+  },
+  {
+    "id": "730000005-full",
+    "seed": 730000005,
+    "arm": "full",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "maxDecisions": 120,
+    "order": 7
+  },
+  {
+    "id": "730000005-baseline",
+    "seed": 730000005,
+    "arm": "baseline",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": false,
+      "jobs": false,
+      "buildings": false
+    },
+    "maxDecisions": 120,
+    "order": 8
+  },
+  {
+    "id": "730000006-baseline",
+    "seed": 730000006,
+    "arm": "baseline",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": false,
+      "jobs": false,
+      "buildings": false
+    },
+    "maxDecisions": 120,
+    "order": 9
+  },
+  {
+    "id": "730000006-full",
+    "seed": 730000006,
+    "arm": "full",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "maxDecisions": 120,
+    "order": 10
+  },
+  {
+    "id": "730000003-baseline",
+    "seed": 730000003,
+    "arm": "baseline",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": false,
+      "jobs": false,
+      "buildings": false
+    },
+    "maxDecisions": 120,
+    "order": 11
+  },
+  {
+    "id": "730000003-full",
+    "seed": 730000003,
+    "arm": "full",
+    "days": 10,
+    "climate": "Seasonal",
+    "focalTown": 0,
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "maxDecisions": 120,
+    "order": 12
+  }
+]

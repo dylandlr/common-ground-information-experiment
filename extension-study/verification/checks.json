@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "All-off extension preserves exact baseline over 30 days",
+    "Flags gate new actions; rejected actions do not mutate state",
+    "Technology prerequisites, exact costs and saturation",
+    "Roles cost one action, speed projects, and never gate base actions",
+    "Public bonuses benefit noncontributors; stacked yields and healing caps",
+    "Exact full-feature replay reconstruction and stable input snapshots",
+    "Public release files match their integrity manifest"
+  ],
+  "paidCalls": 0,
+  "note": "Fixture field edits occur only in mechanism unit tests; pilot trajectories use legal actions."
+}
