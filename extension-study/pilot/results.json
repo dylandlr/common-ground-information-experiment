@@ -1,0 +1,4242 @@
+{
+  "status": "offline-development-pilot-only",
+  "paidCalls": 0,
+  "worlds": 96,
+  "independentPilotSeeds": [
+    720000001,
+    720000002,
+    720000003
+  ],
+  "allFullFeatureProjectsReachable": true,
+  "survivalRange": [
+    1,
+    1
+  ],
+  "interpretation": "Scripted feasibility and mechanics checks; not evidence about LLMs or treatment efficacy",
+  "records": [
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "7901035a7a3c650b1a242c570a7185b50147ca2371fa9cb13a1dfd9f26e588fe"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "989ddeb0179414dc3e8c88581c3e163de68e52add89c0b3c8734c923a24b23c0"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "df5d807bd6de90885725057677514319e7bd5facab3198b53e9ed5297a7d5c65"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "35d08af03f5cba6959667f282b80ffbea83b743591a7b3454ff2e74e724ff46e"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "fb03d357f34d8958675cfb895263d21225eeafc2bef3f74e32ceab32d599c41e"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "db38c5d24506103d26bf2b611944be2aae79cf0055b3cdc8cc914793fa923f2e"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "48ecec02326371a75b1ece81ff8ce0af0aa07a67d99138ea57c21ee438c1fe3a"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "35bda86813f8b43f93b092dd432153991b1b8a78f5958da4cf92adb680e6542b"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "41e60b5273fe597d04f689425e3f66af44dbd47597e05e209d1e948414bb8a86"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "e43984271428652cd0793cbcc038f1c2cd82f7661e66cf1e96b74ff6a8eac0c6"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "a53355e3f926b4beee4d531909232902e51d315515c359d5efb49da9cc0afd5c"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "668a2a0f64d3a50b6130ef270540a687e54ec40b38eaf581f522006c906f1fa3"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "603626aa7c459ff61db4f0c8da4c3e3f2cb862151b93b4569ec1052139a551bc"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "08a4d60920a488e159fe9f3eecd3e55a0b9bee6886bc85919b72018425fe2b6d"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "40adf750441e7a6ef7072ed24267f31da7350ef0cc5d499ef76d1b7d646b04a4"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "f6db232d9890fd4bc2d2b6a42c7a80a805710e56505376070270b6b04fa4722d"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "3e1113861bf2bb78d7ed14083882090fb419aac4f9ed22e74762d89247bac69f"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "9bea2036c0dddd61b2b6298999725a0b0f030e8121d3790c4d0d906a8a677497"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "df7c3201a72dd9e9b0db6966f60f7d7a833a31725e996614a700b459a015bc75"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "126a7ec70c66bca63f68db0f637ef14469a71707e393658e5e94f8ff81e9671f"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "1684de21cea1a643b7606be99e87864f47ffcf48575118fce0b23af306290e76"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "b2c3490c2ddb53601e64e4382d7096b11c3db3799f2e40650cd763e083c5474e"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "475c28739b0319a0112a2c6cf1fa914767af606bfb75993e1b2a649b58b0016e"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "cb9f5b58245f129dfbd2cfc52fd8ee413b813d4ad279fa55208cfaaf76a155ed"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "2fb1e43ed67119dfd35de50e45fb57803881ce80f05becf84426fc8eeb933e91"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "b6a552d6602d1fd35a9ee3d9f39c059ca53d1bfccc1a8a5d2df1aab9b54e506e"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "5ce23566b2807ee85e72b114ed2431f60327f7960fc7e2cd47736038e342ed77"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "4fb9fe1cb8fb1f0d9fb90411267537236c3857fc2cd90d2df65551616710e643"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "df5844c4e9fa29583ccb1732bb3a4650056ffe10f1e99eed21a38da5d8015c50"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "4261f15dfc8553c6c179532861f612586a9e6454069657ae6f5d02b237395bad"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "49baa3ba023a770e584c3a4c2285364f24ea26b3eef9e8bcb2ed2035444801c1"
+    },
+    {
+      "seed": 720000001,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "60ef575ac5e917e4a28564a48e59e3db3494377f15f1d03d5d7586a608f4d3e3"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "dfa7d70575d02fcdef4a30435df81618b4789cd90b84246abc74ab2cca60a129"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "e401d778d985799b230e11ea65aeeb5c9fb63055df74187181e18659d67afb71"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "72b93b9170dddec8fa510cbd1e9dd64254df8ddfd9a83383885927ee1b6622eb"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "7ba44106ae3eda828ba150a20a921a1a4b2c23c3885927cd305fd3e331e3b9d8"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "61477531465b07605420acd3226b16c343a7c4483fb8d0d4b1377466e4388162"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "4663b8d06054834727fbaf6166470166bb3e000f71c7f43dd4efc58ca81a4227"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "98c47c725bfc1d46e253a58a9706683f495c7ae87b35561050888d2028fa731e"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "e02088cfd835b1ab4b8815272d40d7b8f6a3905eeaccb2fec0e2b1d280b87040"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "c74ff5b956517920e7463f0f94e20eb71036afb5d3e164edfa44e846d1b11007"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "a35c5744fc4788b0976a59f9a0ab837bc078562f678980a10635f0f2b93885bb"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "901c30542f04fbf9fabce58d38a57380ce1a6ccaa49bb026e35c77747f07390b"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "d995e8ba5281628b1ddd18b58075531b43baf8358de0b331ea55514a367607ed"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "ca9f99da9e6edd447aa0c21c478d46dbf28242e0cb884d73addfbc8d79da2980"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "9dfbc8cd4e0bb615a444650488a88c2fbc7cf87502c7b5d50f541efca1e5fc42"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "fe5287ca23cfc01f3ca68d59c7d8fe041ac1c66437f90077cec2106bf9a16813"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "f28b221dc407191db05fb687169519c6afa3433b216cc604c1d1822929d24dd9"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "02823b0d606f936a0ae157b243863e399ae20684bafde1087ee9e2fbabe599e6"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "5a8d83372791e62bc6cc9d46e0eb7679375ffec255fac43b4ba8c9990c229151"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "7a917c167588a9a6ac64c81bd74168a60edaba83b0999338adad7c9468a773b4"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "ed17c1fbfc8f304a82f62011c0eedf011409c484ad8502da86f9bf272d27ecbf"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "3c770f7f19224b6984f3700d5b94e7f9eea58b6431efca9a9e86305c830d62cd"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "e1291d38f6b125b333e58567bf24a6e873b205e1e3f5422f391b4f19bc61df73"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "51251e5067820cdd897391f34351e1dcdf575c138da21c0c10c924a6be9f7fc4"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "aa7752e403badecebf5832caa4f6cda195e07e7d31bb85395370c7d638305349"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "d267078a712c9ecd48205a77143ec8c333a32a64189255514335fb0a7199c6d1"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "427d6194ec30ce23796415780d715a53a73e9c3c29be64375da20160924fa6be"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "b3196b8170e083e5aadd07b1dc6870924473298812f024ad2174c2732a6d0ed9"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "a3eb75178f50cb5964480229404397ff1ed91464d8a5ff2cdcb94fafc47be2d3"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "26e08d1bab61af8efc0b22d9816ec0f2ad1ea5bf66c509e5fad4e26df7abc0a1"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "b85004768dc67d56b1d92c034d0f34a47a9cb41666bbc8009e1930139e5e636e"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "9a188239715c4aee1aaed18a10b234be5f694f5a8c2c23b02250b1414e9aac57"
+    },
+    {
+      "seed": 720000002,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "dc88fa72c2055d8e049d18986dc9bdd3e0e1046323ee5c93bb87229f20f0c657"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "980cfb206934e9aad9138e8cb1ccd6541dc6b259521fcbc4c9403e74f2ae1502"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "79d5cc33aadbc80b6951cf7627923ba3c78654394292cd33ffffd7df8e09d615"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "252c4b37f0718b33ea6baee29a986f2d9f56f2038427db0989bd11e70841fea9"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "93e7fb461918f26fcf7c4383a0ed56e38b9f10dbaed0ea46192be14ca18cac34"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "60aee5885ab1ba91492a40d28e12e266fc5dd2819aa8d2e0c2cfe5a4537e9559"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "46ab288dc1c67345d0f2c62874ef08e7e67fba381fa8a298d482a03281ed5268"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "36491ab191db505c677c2df720e63606fd6e9d5e3d78e37ee15a59fe74a5751d"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "0f28d68fa0c4d89a6f042b4354ac02b392039c0eef91f234b755171c256a7272"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "74094ba89ad35ec30deca8dfe87922e5c94f0a1e4adc05911c646872407fde6d"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "593dcfefc6f704d801353bf2a54772f17ddaafde076577fef7cf0211455096a2"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "957156aa99e0ea83a7407f59c158a4bdee25c74799b80a6822e3ef4ee7543121"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "584c2a3ede833962457862512c30679ffb0a999d07b7fbdf10055999e61fd450"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "257c2b7ff84e11a7cce185d356cc565c3f36e79cb3b65edec8acb076e17bd567"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "4125e40b48b3d44afaf128886c58329b5591a3a92ebcfbc38bcee188d6db6a1c"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "d8d2d9cd7d24330c4355478cb418fc5696768ee2559c496131fc8bd9ed360942"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Seasonal",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "2aa6aa70a56106a293b631c647220e3c538c59461989164d7b2c63c7cabbc7ee"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "18cfab97cd98732a421322538aae3e7b22de7ea8d243212587e1db290f04d57b"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "a61b7bfb0b740d82a462cbc79658ad95f952922b9aba04ceab5d2e28f08a3dfb"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "7f9481695c7f5af26fd69ba459e93b2fbd64dfb49dc42c5ca0009524f0a416c5"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "afc81f66a8f0fa355fa05c82c589409d959a6cb4aa43ed263a357ed7a0ed32e0"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "eeaee493cbe131196e645eb71b68908884036d07d1568412b54af0e1edd55c0d"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "38863e24093225ca55cef19d51425399460a7d595ed6aca2fe5f7df71efae5e5"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "6a0feaee4e9106c1c56a35eb915ff5cbbfdf95432152b609c0139a4b6fa0e96a"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": false,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "b07450ec23fb6c25128132577d624d7791c61be0009a3abc14d70111d03e9bf8"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "a4f757826803c12d2b28ca5dd10bc9be5388e2e53556d4f94b52c8c72d4a07f5"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "ab7d703604dc41c9623fc600e6c499e44b9f702e4c8ee5222291bc1d7dabbe8c"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "a79e75861d3e95d6475e86b150b7beeeabf6da218c5c780b82bc8c16c6ff0d69"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": false,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        9,
+        9,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "3aca2dd832c512653fdde480c467d48a1f74855c7b2101603cc5821ce84a695d"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "886be86f00220454bf87d6ff6ea3031e56c39c6573e1d5e70ff08b8474c23486"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": false
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "5061f1f2b2a79b96e9fea5e0ff88ee930f851b994696633561e79e67f4c9331d"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "survival",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      },
+      "contributions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "roles": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ],
+      "jobChanges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalHash": "cbd98555afecd4b8a38dca762da77a6f18a2ca6d96a37bb0c71573267e14743f"
+    },
+    {
+      "seed": 720000003,
+      "days": 30,
+      "flags": {
+        "technology": true,
+        "jobs": true,
+        "buildings": true
+      },
+      "climate": "Lean season",
+      "controller": "development",
+      "healthAllFounders": 100,
+      "founderSurvival": 1,
+      "grossDamage": 0,
+      "damagePerFounderShift": 0,
+      "technologies": {
+        "tools": 3,
+        "irrigation": 3,
+        "medicine": 3
+      },
+      "buildings": {
+        "farm": 3,
+        "workshop": 3,
+        "clinic": 3
+      },
+      "contributions": [
+        0,
+        6,
+        6,
+        0
+      ],
+      "roles": [
+        "farmer",
+        "builder",
+        "scholar",
+        "medic"
+      ],
+      "jobChanges": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalHash": "460a670850da4d9458cf9f066ada53cb4fcbf5e38c2acef8503cf068d3f4b5c9"
+    }
+  ]
+}

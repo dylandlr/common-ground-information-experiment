@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "complete replay resume makes zero duplicate calls",
+    "inputs/wire/metadata retained without authentication headers",
+    "unresolved in-flight request blocks resume",
+    "mismatched replay rejected",
+    "budget stops before transport",
+    "recorded 503 resumes once without scripted substitution",
+    "simultaneous requests cannot over-reserve budget",
+    "bounded Windows sharing-lock retry preserves atomic saves"
+  ],
+  "networkCalls": 0,
+  "testDirectories": 6
+}

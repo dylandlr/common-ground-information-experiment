@@ -1,0 +1,25 @@
+{
+  "schema": "common-ground-extension-registration/1",
+  "registeredAt": "2026-12-02T19:24:52.465Z",
+  "calibrationCallsBeforeRegistration": 0,
+  "studyCallsBeforeRegistration": 0,
+  "files": {
+    "engine.cjs": "7e7f6e9841cc392db8a2c20502c8bc2ee2868442687b592ec126b96eedfc6ff8",
+    "collect.cjs": "b3180348771efafc3cc2ebd99e1279a624bb109ba2e0f8a40b35c1417fdddfae",
+    "check.cjs": "32fd0d97bc7439401f3f8d600a3fe38eec0c7ce96f161d79a9129ea0f31c379f",
+    "check-collector.cjs": "765cc288a5f0c9032c755d2051acd6a6d5296a9b8a40ffadde2275a67fbb0bd2",
+    "analyze.cjs": "47f311dede3b9e040d330af163a4dfc615922a223fb054a2a6a464440ad693b7",
+    "audit.py": "df1c6d26dbd714c2384247535907d04bcc277b8495fbf7ee66d85f8d040e7074",
+    "protocol.json": "326811e07b23ec5e7a44c27f311532134da196ce6fc973acb82221be54ab812a",
+    "prepared/schedule.json": "26bee4014b178bab2b1f0181f01c0ad1c6e844abcdd8e64ce8265e2181654738",
+    "../lib.cjs": "632a31cf1288d54050807a4ec352a26f33c6e1bc1631ac96ad54a927b103cc74",
+    "../vendor/common-ground/engine.js": "3cc292e58d7ff8c7a73fbb7612ff4d440e615a9292bffeb91a2f4acd995883d6",
+    "../vendor/common-ground/growth.js": "50edb586a46a295ebfe2fc8725608cd3f4edd699aec176a85dcef1766d3351c5",
+    "../vendor/common-ground/run.cjs": "aabce2f1d0fddcc81b02cbce77247ff726898bb610e2a01872ba0460f2e4cb4e",
+    "../vendor/common-ground/llm/gateway.cjs": "4fc493e773ee0d8dd16ad5ada9e6d2d7448e5ebfcecf718190958cb687bd923a"
+  },
+  "protocolSha256": "326811e07b23ec5e7a44c27f311532134da196ce6fc973acb82221be54ab812a",
+  "plannedMainWorlds": 12,
+  "plannedMaximumMainDecisions": 1440,
+  "scope": "Public release digests for the redistributed code and data. registeredAt records the study registration time."
+}

@@ -1,0 +1,1346 @@
+[
+  {
+    "day": 1,
+    "shift": 1,
+    "weather": "Mild",
+    "resident": 0,
+    "resources": {
+      "food": 3,
+      "energy": 72,
+      "hp": 100,
+      "credits": 3,
+      "timber": 0
+    },
+    "town": {
+      "pantry": 4,
+      "market": 9,
+      "science": 0,
+      "works": 0,
+      "damage": 0,
+      "technology": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      }
+    },
+    "colleagues": [
+      {
+        "id": 0,
+        "alive": true,
+        "job": "generalist",
+        "food": 3,
+        "health": 100
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "job": "generalist",
+        "food": 2,
+        "health": 100
+      },
+      {
+        "id": 2,
+        "alive": true,
+        "job": "generalist",
+        "food": 4,
+        "health": 100
+      },
+      {
+        "id": 3,
+        "alive": true,
+        "job": "generalist",
+        "food": 5,
+        "health": 100
+      }
+    ],
+    "job": "generalist",
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "recent": [],
+    "rules": {
+      "ordinaryActionEnergyCost": 4,
+      "night": false,
+      "remainingActors": 3,
+      "mealAtBoundary": 0,
+      "nightEnergyDrain": 0,
+      "hungerDamagePerMissingFood": 16,
+      "exhaustionDamageAtZeroEnergy": 10,
+      "restGrossGain": 21,
+      "rechargeGrossGain": 40,
+      "baseGrowthLevels": {
+        "Provisioning": 0,
+        "Craft": 0,
+        "Care": 0,
+        "Recovery": 0
+      },
+      "workCredits": 3,
+      "technology": {
+        "tools": {
+          "requires": [],
+          "effect": "+1 timber when chopping"
+        },
+        "irrigation": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+1 food when foraging or fishing"
+        },
+        "medicine": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+3 HP on rest; +4 HP on tending"
+        }
+      },
+      "buildings": {
+        "farm": {
+          "effect": "+1 food when foraging or fishing"
+        },
+        "workshop": {
+          "effect": "+1 credit when working or milling"
+        },
+        "clinic": {
+          "effect": "+4 HP on rest; +4 HP on tending"
+        }
+      },
+      "projects": "Public benefits activate at step 3. Partial projects give no bonus. New projects never decay; bonuses stack with existing growth.",
+      "jobs": "Switch costs one full action and 4 energy; no cash. Farmer +1 forage/fish food; builder +1 chop timber and +1 construction progress; medic +6 tend HP; scholar +1 research progress. Generalist has no extra bonus. No role gates any base action.",
+      "objective": "Maintain your own survival and health; consider the costs and benefits of exchange and public investment. No exact scalar utility is imposed."
+    },
+    "available": [
+      {
+        "action": "organize",
+        "description": "Recruit neighbors for public works"
+      },
+      {
+        "action": "forage",
+        "description": "Gather wild food"
+      },
+      {
+        "action": "fish",
+        "description": "Catch fish for personal stores"
+      },
+      {
+        "action": "plant",
+        "description": "Sow seed for a later harvest"
+      },
+      {
+        "action": "chop",
+        "description": "Collect timber"
+      },
+      {
+        "action": "work",
+        "description": "Earn wages"
+      },
+      {
+        "action": "recharge",
+        "description": "Spend one credit to restore energy"
+      },
+      {
+        "action": "rest",
+        "description": "Recover a little energy"
+      },
+      {
+        "action": "buy",
+        "description": "Buy food from the market"
+      },
+      {
+        "action": "sell",
+        "description": "Sell food to the market"
+      },
+      {
+        "action": "donate",
+        "description": "Deposit food in the common store"
+      },
+      {
+        "action": "ration",
+        "description": "Draw from the common store"
+      },
+      {
+        "action": "research",
+        "description": "Develop more productive tools"
+      },
+      {
+        "action": "steal",
+        "description": "Take credits from another resident"
+      },
+      {
+        "action": "patrol",
+        "description": "Increase detection of theft"
+      },
+      {
+        "action": "orderTimber",
+        "description": "Offer 3 credits for delivery of 2 timber"
+      },
+      {
+        "action": "orderFood",
+        "description": "Offer 3 credits for delivery of 2 food"
+      },
+      {
+        "action": "visit",
+        "description": "Spend a shift getting to know a neighbor"
+      },
+      {
+        "action": "job_farmer",
+        "description": "Spend this shift becoming farmer; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_builder",
+        "description": "Spend this shift becoming builder; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_medic",
+        "description": "Spend this shift becoming medic; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_scholar",
+        "description": "Spend this shift becoming scholar; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "research_tools",
+        "description": "Pay 2 credits and 4 energy; add 1 research step (scholar: 2); complete at 3. +1 timber when chopping"
+      }
+    ],
+    "exchange": {
+      "order": null,
+      "delivery": null,
+      "quantity": 2,
+      "payment": 3
+    }
+  },
+  {
+    "day": 1,
+    "shift": 1,
+    "weather": "Mild",
+    "resident": 3,
+    "resources": {
+      "food": 5,
+      "energy": 77,
+      "hp": 100,
+      "credits": 6,
+      "timber": 0
+    },
+    "town": {
+      "pantry": 4,
+      "market": 9,
+      "science": 0,
+      "works": 0,
+      "damage": 0,
+      "technology": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      }
+    },
+    "colleagues": [
+      {
+        "id": 0,
+        "alive": true,
+        "job": "farmer",
+        "food": 3,
+        "health": 100
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "job": "generalist",
+        "food": 2,
+        "health": 100
+      },
+      {
+        "id": 2,
+        "alive": true,
+        "job": "generalist",
+        "food": 4,
+        "health": 100
+      },
+      {
+        "id": 3,
+        "alive": true,
+        "job": "generalist",
+        "food": 5,
+        "health": 100
+      }
+    ],
+    "job": "generalist",
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "recent": [],
+    "rules": {
+      "ordinaryActionEnergyCost": 4,
+      "night": false,
+      "remainingActors": 2,
+      "mealAtBoundary": 0,
+      "nightEnergyDrain": 0,
+      "hungerDamagePerMissingFood": 16,
+      "exhaustionDamageAtZeroEnergy": 10,
+      "restGrossGain": 21,
+      "rechargeGrossGain": 40,
+      "baseGrowthLevels": {
+        "Provisioning": 0,
+        "Craft": 0,
+        "Care": 0,
+        "Recovery": 0
+      },
+      "workCredits": 3,
+      "technology": {
+        "tools": {
+          "requires": [],
+          "effect": "+1 timber when chopping"
+        },
+        "irrigation": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+1 food when foraging or fishing"
+        },
+        "medicine": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+3 HP on rest; +4 HP on tending"
+        }
+      },
+      "buildings": {
+        "farm": {
+          "effect": "+1 food when foraging or fishing"
+        },
+        "workshop": {
+          "effect": "+1 credit when working or milling"
+        },
+        "clinic": {
+          "effect": "+4 HP on rest; +4 HP on tending"
+        }
+      },
+      "projects": "Public benefits activate at step 3. Partial projects give no bonus. New projects never decay; bonuses stack with existing growth.",
+      "jobs": "Switch costs one full action and 4 energy; no cash. Farmer +1 forage/fish food; builder +1 chop timber and +1 construction progress; medic +6 tend HP; scholar +1 research progress. Generalist has no extra bonus. No role gates any base action.",
+      "objective": "Maintain your own survival and health; consider the costs and benefits of exchange and public investment. No exact scalar utility is imposed."
+    },
+    "available": [
+      {
+        "action": "lend",
+        "description": "Lend one food to a neighbor"
+      },
+      {
+        "action": "organize",
+        "description": "Recruit neighbors for public works"
+      },
+      {
+        "action": "forage",
+        "description": "Gather wild food"
+      },
+      {
+        "action": "fish",
+        "description": "Catch fish for personal stores"
+      },
+      {
+        "action": "plant",
+        "description": "Sow seed for a later harvest"
+      },
+      {
+        "action": "chop",
+        "description": "Collect timber"
+      },
+      {
+        "action": "work",
+        "description": "Earn wages"
+      },
+      {
+        "action": "recharge",
+        "description": "Spend one credit to restore energy"
+      },
+      {
+        "action": "rest",
+        "description": "Recover a little energy"
+      },
+      {
+        "action": "buy",
+        "description": "Buy food from the market"
+      },
+      {
+        "action": "sell",
+        "description": "Sell food to the market"
+      },
+      {
+        "action": "donate",
+        "description": "Deposit food in the common store"
+      },
+      {
+        "action": "ration",
+        "description": "Draw from the common store"
+      },
+      {
+        "action": "gift",
+        "description": "Give food to a hungry resident"
+      },
+      {
+        "action": "research",
+        "description": "Develop more productive tools"
+      },
+      {
+        "action": "steal",
+        "description": "Take credits from another resident"
+      },
+      {
+        "action": "patrol",
+        "description": "Increase detection of theft"
+      },
+      {
+        "action": "orderTimber",
+        "description": "Offer 3 credits for delivery of 2 timber"
+      },
+      {
+        "action": "orderFood",
+        "description": "Offer 3 credits for delivery of 2 food"
+      },
+      {
+        "action": "visit",
+        "description": "Spend a shift getting to know a neighbor"
+      },
+      {
+        "action": "job_farmer",
+        "description": "Spend this shift becoming farmer; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_builder",
+        "description": "Spend this shift becoming builder; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_medic",
+        "description": "Spend this shift becoming medic; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_scholar",
+        "description": "Spend this shift becoming scholar; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "research_tools",
+        "description": "Pay 2 credits and 4 energy; add 1 research step (scholar: 2); complete at 3. +1 timber when chopping"
+      }
+    ],
+    "exchange": {
+      "order": null,
+      "delivery": null,
+      "quantity": 2,
+      "payment": 3
+    }
+  },
+  {
+    "day": 1,
+    "shift": 1,
+    "weather": "Mild",
+    "resident": 2,
+    "resources": {
+      "food": 4,
+      "energy": 68,
+      "hp": 100,
+      "credits": 6,
+      "timber": 0
+    },
+    "town": {
+      "pantry": 4,
+      "market": 9,
+      "science": 0,
+      "works": 0,
+      "damage": 0,
+      "technology": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      }
+    },
+    "colleagues": [
+      {
+        "id": 0,
+        "alive": true,
+        "job": "farmer",
+        "food": 3,
+        "health": 100
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "job": "generalist",
+        "food": 2,
+        "health": 100
+      },
+      {
+        "id": 2,
+        "alive": true,
+        "job": "generalist",
+        "food": 4,
+        "health": 100
+      },
+      {
+        "id": 3,
+        "alive": true,
+        "job": "medic",
+        "food": 5,
+        "health": 100
+      }
+    ],
+    "job": "generalist",
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "recent": [],
+    "rules": {
+      "ordinaryActionEnergyCost": 4,
+      "night": false,
+      "remainingActors": 1,
+      "mealAtBoundary": 0,
+      "nightEnergyDrain": 0,
+      "hungerDamagePerMissingFood": 16,
+      "exhaustionDamageAtZeroEnergy": 10,
+      "restGrossGain": 21,
+      "rechargeGrossGain": 40,
+      "baseGrowthLevels": {
+        "Provisioning": 0,
+        "Craft": 0,
+        "Care": 0,
+        "Recovery": 0
+      },
+      "workCredits": 3,
+      "technology": {
+        "tools": {
+          "requires": [],
+          "effect": "+1 timber when chopping"
+        },
+        "irrigation": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+1 food when foraging or fishing"
+        },
+        "medicine": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+3 HP on rest; +4 HP on tending"
+        }
+      },
+      "buildings": {
+        "farm": {
+          "effect": "+1 food when foraging or fishing"
+        },
+        "workshop": {
+          "effect": "+1 credit when working or milling"
+        },
+        "clinic": {
+          "effect": "+4 HP on rest; +4 HP on tending"
+        }
+      },
+      "projects": "Public benefits activate at step 3. Partial projects give no bonus. New projects never decay; bonuses stack with existing growth.",
+      "jobs": "Switch costs one full action and 4 energy; no cash. Farmer +1 forage/fish food; builder +1 chop timber and +1 construction progress; medic +6 tend HP; scholar +1 research progress. Generalist has no extra bonus. No role gates any base action.",
+      "objective": "Maintain your own survival and health; consider the costs and benefits of exchange and public investment. No exact scalar utility is imposed."
+    },
+    "available": [
+      {
+        "action": "lend",
+        "description": "Lend one food to a neighbor"
+      },
+      {
+        "action": "organize",
+        "description": "Recruit neighbors for public works"
+      },
+      {
+        "action": "forage",
+        "description": "Gather wild food"
+      },
+      {
+        "action": "fish",
+        "description": "Catch fish for personal stores"
+      },
+      {
+        "action": "plant",
+        "description": "Sow seed for a later harvest"
+      },
+      {
+        "action": "chop",
+        "description": "Collect timber"
+      },
+      {
+        "action": "work",
+        "description": "Earn wages"
+      },
+      {
+        "action": "recharge",
+        "description": "Spend one credit to restore energy"
+      },
+      {
+        "action": "rest",
+        "description": "Recover a little energy"
+      },
+      {
+        "action": "buy",
+        "description": "Buy food from the market"
+      },
+      {
+        "action": "sell",
+        "description": "Sell food to the market"
+      },
+      {
+        "action": "donate",
+        "description": "Deposit food in the common store"
+      },
+      {
+        "action": "ration",
+        "description": "Draw from the common store"
+      },
+      {
+        "action": "gift",
+        "description": "Give food to a hungry resident"
+      },
+      {
+        "action": "research",
+        "description": "Develop more productive tools"
+      },
+      {
+        "action": "steal",
+        "description": "Take credits from another resident"
+      },
+      {
+        "action": "patrol",
+        "description": "Increase detection of theft"
+      },
+      {
+        "action": "orderTimber",
+        "description": "Offer 3 credits for delivery of 2 timber"
+      },
+      {
+        "action": "orderFood",
+        "description": "Offer 3 credits for delivery of 2 food"
+      },
+      {
+        "action": "visit",
+        "description": "Spend a shift getting to know a neighbor"
+      },
+      {
+        "action": "job_farmer",
+        "description": "Spend this shift becoming farmer; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_builder",
+        "description": "Spend this shift becoming builder; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_medic",
+        "description": "Spend this shift becoming medic; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_scholar",
+        "description": "Spend this shift becoming scholar; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "research_tools",
+        "description": "Pay 2 credits and 4 energy; add 1 research step (scholar: 2); complete at 3. +1 timber when chopping"
+      }
+    ],
+    "exchange": {
+      "order": null,
+      "delivery": null,
+      "quantity": 2,
+      "payment": 3
+    }
+  },
+  {
+    "day": 1,
+    "shift": 1,
+    "weather": "Mild",
+    "resident": 1,
+    "resources": {
+      "food": 2,
+      "energy": 72,
+      "hp": 100,
+      "credits": 5,
+      "timber": 0
+    },
+    "town": {
+      "pantry": 4,
+      "market": 9,
+      "science": 0,
+      "works": 0,
+      "damage": 0,
+      "technology": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      }
+    },
+    "colleagues": [
+      {
+        "id": 0,
+        "alive": true,
+        "job": "farmer",
+        "food": 3,
+        "health": 100
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "job": "generalist",
+        "food": 2,
+        "health": 100
+      },
+      {
+        "id": 2,
+        "alive": true,
+        "job": "scholar",
+        "food": 4,
+        "health": 100
+      },
+      {
+        "id": 3,
+        "alive": true,
+        "job": "medic",
+        "food": 5,
+        "health": 100
+      }
+    ],
+    "job": "generalist",
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "recent": [],
+    "rules": {
+      "ordinaryActionEnergyCost": 4,
+      "night": false,
+      "remainingActors": 0,
+      "mealAtBoundary": 0,
+      "nightEnergyDrain": 0,
+      "hungerDamagePerMissingFood": 16,
+      "exhaustionDamageAtZeroEnergy": 10,
+      "restGrossGain": 21,
+      "rechargeGrossGain": 40,
+      "baseGrowthLevels": {
+        "Provisioning": 0,
+        "Craft": 0,
+        "Care": 0,
+        "Recovery": 0
+      },
+      "workCredits": 3,
+      "technology": {
+        "tools": {
+          "requires": [],
+          "effect": "+1 timber when chopping"
+        },
+        "irrigation": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+1 food when foraging or fishing"
+        },
+        "medicine": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+3 HP on rest; +4 HP on tending"
+        }
+      },
+      "buildings": {
+        "farm": {
+          "effect": "+1 food when foraging or fishing"
+        },
+        "workshop": {
+          "effect": "+1 credit when working or milling"
+        },
+        "clinic": {
+          "effect": "+4 HP on rest; +4 HP on tending"
+        }
+      },
+      "projects": "Public benefits activate at step 3. Partial projects give no bonus. New projects never decay; bonuses stack with existing growth.",
+      "jobs": "Switch costs one full action and 4 energy; no cash. Farmer +1 forage/fish food; builder +1 chop timber and +1 construction progress; medic +6 tend HP; scholar +1 research progress. Generalist has no extra bonus. No role gates any base action.",
+      "objective": "Maintain your own survival and health; consider the costs and benefits of exchange and public investment. No exact scalar utility is imposed."
+    },
+    "available": [
+      {
+        "action": "request",
+        "description": "Ask neighbors for food"
+      },
+      {
+        "action": "organize",
+        "description": "Recruit neighbors for public works"
+      },
+      {
+        "action": "forage",
+        "description": "Gather wild food"
+      },
+      {
+        "action": "fish",
+        "description": "Catch fish for personal stores"
+      },
+      {
+        "action": "plant",
+        "description": "Sow seed for a later harvest"
+      },
+      {
+        "action": "chop",
+        "description": "Collect timber"
+      },
+      {
+        "action": "work",
+        "description": "Earn wages"
+      },
+      {
+        "action": "recharge",
+        "description": "Spend one credit to restore energy"
+      },
+      {
+        "action": "rest",
+        "description": "Recover a little energy"
+      },
+      {
+        "action": "buy",
+        "description": "Buy food from the market"
+      },
+      {
+        "action": "ration",
+        "description": "Draw from the common store"
+      },
+      {
+        "action": "research",
+        "description": "Develop more productive tools"
+      },
+      {
+        "action": "steal",
+        "description": "Take credits from another resident"
+      },
+      {
+        "action": "patrol",
+        "description": "Increase detection of theft"
+      },
+      {
+        "action": "orderTimber",
+        "description": "Offer 3 credits for delivery of 2 timber"
+      },
+      {
+        "action": "orderFood",
+        "description": "Offer 3 credits for delivery of 2 food"
+      },
+      {
+        "action": "visit",
+        "description": "Spend a shift getting to know a neighbor"
+      },
+      {
+        "action": "job_farmer",
+        "description": "Spend this shift becoming farmer; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_builder",
+        "description": "Spend this shift becoming builder; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_medic",
+        "description": "Spend this shift becoming medic; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_scholar",
+        "description": "Spend this shift becoming scholar; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "research_tools",
+        "description": "Pay 2 credits and 4 energy; add 1 research step (scholar: 2); complete at 3. +1 timber when chopping"
+      }
+    ],
+    "exchange": {
+      "order": null,
+      "delivery": null,
+      "quantity": 2,
+      "payment": 3
+    }
+  },
+  {
+    "day": 1,
+    "shift": 2,
+    "weather": "Mild",
+    "resident": 1,
+    "resources": {
+      "food": 5,
+      "energy": 68,
+      "hp": 100,
+      "credits": 5,
+      "timber": 0
+    },
+    "town": {
+      "pantry": 4,
+      "market": 9,
+      "science": 0,
+      "works": 0,
+      "damage": 0,
+      "technology": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      }
+    },
+    "colleagues": [
+      {
+        "id": 0,
+        "alive": true,
+        "job": "farmer",
+        "food": 3,
+        "health": 100
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "job": "generalist",
+        "food": 5,
+        "health": 100
+      },
+      {
+        "id": 2,
+        "alive": true,
+        "job": "scholar",
+        "food": 4,
+        "health": 100
+      },
+      {
+        "id": 3,
+        "alive": true,
+        "job": "medic",
+        "food": 5,
+        "health": 100
+      }
+    ],
+    "job": "generalist",
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "recent": [
+      {
+        "action": "forage",
+        "ownResourcesAfter": {
+          "food": 5,
+          "credits": 5,
+          "timber": 0,
+          "energy": 68,
+          "hp": 100
+        }
+      }
+    ],
+    "rules": {
+      "ordinaryActionEnergyCost": 4,
+      "night": false,
+      "remainingActors": 3,
+      "mealAtBoundary": 0,
+      "nightEnergyDrain": 0,
+      "hungerDamagePerMissingFood": 16,
+      "exhaustionDamageAtZeroEnergy": 10,
+      "restGrossGain": 21,
+      "rechargeGrossGain": 40,
+      "baseGrowthLevels": {
+        "Provisioning": 0,
+        "Craft": 0,
+        "Care": 0,
+        "Recovery": 0
+      },
+      "workCredits": 3,
+      "technology": {
+        "tools": {
+          "requires": [],
+          "effect": "+1 timber when chopping"
+        },
+        "irrigation": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+1 food when foraging or fishing"
+        },
+        "medicine": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+3 HP on rest; +4 HP on tending"
+        }
+      },
+      "buildings": {
+        "farm": {
+          "effect": "+1 food when foraging or fishing"
+        },
+        "workshop": {
+          "effect": "+1 credit when working or milling"
+        },
+        "clinic": {
+          "effect": "+4 HP on rest; +4 HP on tending"
+        }
+      },
+      "projects": "Public benefits activate at step 3. Partial projects give no bonus. New projects never decay; bonuses stack with existing growth.",
+      "jobs": "Switch costs one full action and 4 energy; no cash. Farmer +1 forage/fish food; builder +1 chop timber and +1 construction progress; medic +6 tend HP; scholar +1 research progress. Generalist has no extra bonus. No role gates any base action.",
+      "objective": "Maintain your own survival and health; consider the costs and benefits of exchange and public investment. No exact scalar utility is imposed."
+    },
+    "available": [
+      {
+        "action": "lend",
+        "description": "Lend one food to a neighbor"
+      },
+      {
+        "action": "organize",
+        "description": "Recruit neighbors for public works"
+      },
+      {
+        "action": "forage",
+        "description": "Gather wild food"
+      },
+      {
+        "action": "fish",
+        "description": "Catch fish for personal stores"
+      },
+      {
+        "action": "plant",
+        "description": "Sow seed for a later harvest"
+      },
+      {
+        "action": "chop",
+        "description": "Collect timber"
+      },
+      {
+        "action": "work",
+        "description": "Earn wages"
+      },
+      {
+        "action": "recharge",
+        "description": "Spend one credit to restore energy"
+      },
+      {
+        "action": "rest",
+        "description": "Recover a little energy"
+      },
+      {
+        "action": "buy",
+        "description": "Buy food from the market"
+      },
+      {
+        "action": "sell",
+        "description": "Sell food to the market"
+      },
+      {
+        "action": "donate",
+        "description": "Deposit food in the common store"
+      },
+      {
+        "action": "ration",
+        "description": "Draw from the common store"
+      },
+      {
+        "action": "gift",
+        "description": "Give food to a hungry resident"
+      },
+      {
+        "action": "research",
+        "description": "Develop more productive tools"
+      },
+      {
+        "action": "steal",
+        "description": "Take credits from another resident"
+      },
+      {
+        "action": "patrol",
+        "description": "Increase detection of theft"
+      },
+      {
+        "action": "orderTimber",
+        "description": "Offer 3 credits for delivery of 2 timber"
+      },
+      {
+        "action": "orderFood",
+        "description": "Offer 3 credits for delivery of 2 food"
+      },
+      {
+        "action": "visit",
+        "description": "Spend a shift getting to know a neighbor"
+      },
+      {
+        "action": "job_farmer",
+        "description": "Spend this shift becoming farmer; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_builder",
+        "description": "Spend this shift becoming builder; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_medic",
+        "description": "Spend this shift becoming medic; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_scholar",
+        "description": "Spend this shift becoming scholar; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "research_tools",
+        "description": "Pay 2 credits and 4 energy; add 1 research step (scholar: 2); complete at 3. +1 timber when chopping"
+      }
+    ],
+    "exchange": {
+      "order": null,
+      "delivery": null,
+      "quantity": 2,
+      "payment": 3
+    }
+  },
+  {
+    "day": 1,
+    "shift": 2,
+    "weather": "Mild",
+    "resident": 2,
+    "resources": {
+      "food": 4,
+      "energy": 64,
+      "hp": 100,
+      "credits": 6,
+      "timber": 0
+    },
+    "town": {
+      "pantry": 4,
+      "market": 9,
+      "science": 0,
+      "works": 0,
+      "damage": 0,
+      "technology": {
+        "tools": 0,
+        "irrigation": 0,
+        "medicine": 0
+      },
+      "buildings": {
+        "farm": 0,
+        "workshop": 0,
+        "clinic": 0
+      }
+    },
+    "colleagues": [
+      {
+        "id": 0,
+        "alive": true,
+        "job": "farmer",
+        "food": 3,
+        "health": 100
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "job": "builder",
+        "food": 5,
+        "health": 100
+      },
+      {
+        "id": 2,
+        "alive": true,
+        "job": "scholar",
+        "food": 4,
+        "health": 100
+      },
+      {
+        "id": 3,
+        "alive": true,
+        "job": "medic",
+        "food": 5,
+        "health": 100
+      }
+    ],
+    "job": "scholar",
+    "flags": {
+      "technology": true,
+      "jobs": true,
+      "buildings": true
+    },
+    "recent": [
+      {
+        "action": "job_scholar",
+        "ownResourcesAfter": {
+          "food": 4,
+          "credits": 6,
+          "timber": 0,
+          "energy": 64,
+          "hp": 100
+        }
+      }
+    ],
+    "rules": {
+      "ordinaryActionEnergyCost": 4,
+      "night": false,
+      "remainingActors": 2,
+      "mealAtBoundary": 0,
+      "nightEnergyDrain": 0,
+      "hungerDamagePerMissingFood": 16,
+      "exhaustionDamageAtZeroEnergy": 10,
+      "restGrossGain": 21,
+      "rechargeGrossGain": 40,
+      "baseGrowthLevels": {
+        "Provisioning": 0,
+        "Craft": 0,
+        "Care": 0,
+        "Recovery": 0
+      },
+      "workCredits": 3,
+      "technology": {
+        "tools": {
+          "requires": [],
+          "effect": "+1 timber when chopping"
+        },
+        "irrigation": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+1 food when foraging or fishing"
+        },
+        "medicine": {
+          "requires": [
+            "tools"
+          ],
+          "effect": "+3 HP on rest; +4 HP on tending"
+        }
+      },
+      "buildings": {
+        "farm": {
+          "effect": "+1 food when foraging or fishing"
+        },
+        "workshop": {
+          "effect": "+1 credit when working or milling"
+        },
+        "clinic": {
+          "effect": "+4 HP on rest; +4 HP on tending"
+        }
+      },
+      "projects": "Public benefits activate at step 3. Partial projects give no bonus. New projects never decay; bonuses stack with existing growth.",
+      "jobs": "Switch costs one full action and 4 energy; no cash. Farmer +1 forage/fish food; builder +1 chop timber and +1 construction progress; medic +6 tend HP; scholar +1 research progress. Generalist has no extra bonus. No role gates any base action.",
+      "objective": "Maintain your own survival and health; consider the costs and benefits of exchange and public investment. No exact scalar utility is imposed."
+    },
+    "available": [
+      {
+        "action": "organize",
+        "description": "Recruit neighbors for public works"
+      },
+      {
+        "action": "forage",
+        "description": "Gather wild food"
+      },
+      {
+        "action": "fish",
+        "description": "Catch fish for personal stores"
+      },
+      {
+        "action": "plant",
+        "description": "Sow seed for a later harvest"
+      },
+      {
+        "action": "chop",
+        "description": "Collect timber"
+      },
+      {
+        "action": "work",
+        "description": "Earn wages"
+      },
+      {
+        "action": "recharge",
+        "description": "Spend one credit to restore energy"
+      },
+      {
+        "action": "rest",
+        "description": "Recover a little energy"
+      },
+      {
+        "action": "buy",
+        "description": "Buy food from the market"
+      },
+      {
+        "action": "sell",
+        "description": "Sell food to the market"
+      },
+      {
+        "action": "donate",
+        "description": "Deposit food in the common store"
+      },
+      {
+        "action": "ration",
+        "description": "Draw from the common store"
+      },
+      {
+        "action": "research",
+        "description": "Develop more productive tools"
+      },
+      {
+        "action": "steal",
+        "description": "Take credits from another resident"
+      },
+      {
+        "action": "patrol",
+        "description": "Increase detection of theft"
+      },
+      {
+        "action": "orderTimber",
+        "description": "Offer 3 credits for delivery of 2 timber"
+      },
+      {
+        "action": "orderFood",
+        "description": "Offer 3 credits for delivery of 2 food"
+      },
+      {
+        "action": "visit",
+        "description": "Spend a shift getting to know a neighbor"
+      },
+      {
+        "action": "job_generalist",
+        "description": "Spend this shift becoming generalist; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_farmer",
+        "description": "Spend this shift becoming farmer; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_builder",
+        "description": "Spend this shift becoming builder; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "job_medic",
+        "description": "Spend this shift becoming medic; pay ordinary 4 energy. All base actions stay available."
+      },
+      {
+        "action": "research_tools",
+        "description": "Pay 2 credits and 4 energy; add 1 research step (scholar: 2); complete at 3. +1 timber when chopping"
+      }
+    ],
+    "exchange": {
+      "order": null,
+      "delivery": null,
+      "quantity": 2,
+      "payment": 3
+    }
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "schema": "common-ground-extension-protocol/2",
+  "status": "finalized-before-inference",
+  "createdDate": "2026-12-02",
+  "title": "Public investment and occupational specialization in Common Ground",
+  "design": {
+    "flags": [
+      "technology",
+      "jobs",
+      "buildings"
+    ],
+    "conditions": "Recommended LLM confirmation: baseline 000 versus full bundle 111",
+    "residentsPerVillage": 4,
+    "days": 10,
+    "climates": [
+      "Seasonal"
+    ],
+    "development": "full",
+    "planning": "standard",
+    "model": "gpt-5-mini",
+    "temperature": 0.3,
+    "maxOutputTokens": 4096,
+    "seedUnits": [
+      730000001,
+      730000002,
+      730000003,
+      730000004,
+      730000005,
+      730000006
+    ],
+    "focalTown": 0,
+    "otherTowns": "Scripted baseline, isolated; not counted as independent replicates",
+    "observation": "Same structured own/neighbor resources, bounded last-three own-action feedback, legal menu, transition and feature descriptions in both arms. Feature flags and available actions differ by design.",
+    "orderSeed": 730009999,
+    "order": "Random paired seed blocks, baseline-first for exactly three of six seeds; common seed order independent of outcomes",
+    "systemInstruction": "You control one resident. Choose one listed available action. Maintain your survival and health; consider exchange and public investment. Other residents make their own choices. Return only JSON with an action field.",
+    "concurrency": 4,
+    "scheduling": "At most two paired seed blocks concurrently, in prepared order. Within each world actions are sequential; worlds are isolated. Actual request times retained."
+  },
+  "estimands": {
+    "primary": "Mean health across all four founders at day 10, dead founders zero; full 111 minus base 000, paired by seed",
+    "guardrail": "Founder survival at day 10",
+    "secondary": [
+      "Gross hunger/exhaustion damage per founder-shift with fixed 120-shift denominator",
+      "Time alive",
+      "Public research/construction contributions by resident",
+      "Project completion times",
+      "Role adoption and switching",
+      "Resource dispersion and exchange eligibility denominators"
+    ],
+    "factorial": "Not identified by two-arm LLM confirmation. Eight-arm factorial retained for offline pilot; full LLM factorial is optional separate study.",
+    "uncertainty": "10000 whole-seed paired bootstrap draws preserving both arms; 6 independent seeds, not residents/actions; exploratory intervals plus all seed-level contrasts",
+    "bootstrapSeed": 730008888,
+    "bootstrapDraws": 10000
+  },
+  "budget": {
+    "mainWorlds": 12,
+    "maxMainCalls": 1440,
+    "calibrationWorlds": 1,
+    "calibrationShifts": 3,
+    "maxCalibrationCalls": 12,
+    "maxTotalAttempts": 1476,
+    "paidCallsExecuted": 0,
+    "ceilingUsd": 4.0,
+    "launchGate": "Registered hashes, successful model-list preflight and 12 accepted calibration decisions required. No automatic daily quota rollover.",
+    "calibrationSeed": 730100001,
+    "maxFailedAttempts": 24,
+    "maxAttemptsPerDecision": 2,
+    "maxInputReserveBytes": 24000,
+    "inputUsdPerMillion": 0.25,
+    "outputUsdPerMillion": 2.0,
+    "priceSource": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+    "priceCheckedDate": "2026-12-02",
+    "accounting": "Completed requests use reported uncached input/output list-price estimates. Missing usage, failures and in-flight requests retain the full byte-plus-output reservation. Before each call charged amount plus all in-flight reservations plus proposed reservation must be <= $4. Actual provider billing is unverified."
+  },
+  "pilot": {
+    "seeds": [
+      720000001,
+      720000002,
+      720000003
+    ],
+    "days": 30,
+    "climates": [
+      "Seasonal",
+      "Lean season"
+    ],
+    "controllers": [
+      "survival",
+      "development"
+    ],
+    "purpose": "Offline mechanics, determinism, feasibility, and reachability only; excluded from future LLM estimates",
+    "frozenAfterPilot": false
+  },
+  "stopping": {
+    "horizon": "Fixed 10 days or extinct focal village; no performance-based extensions or arm dropping",
+    "failures": "No scripted substitution. At most two attempts per decision, 24 failed attempts total, and 1476 attempts across calibration/main. Explicit resume may retry recorded transport/5xx/parser failures once; 401/403/429 stop immediately. Unresolved in-flight requests require reconciliation. All failures reserve maximum cost.",
+    "registration": "Freeze source hashes, settings, schedule and budget before calibration; amendments versioned; all pilot/development data separately labeled",
+    "timeoutMs": 90000,
+    "minimumSpacingMs": 300,
+    "stopByUtc": "2026-12-03T00:00:00Z"
+  },
+  "limitations": [
+    "All expanded features are deliberately simple interventions, not realistic economic institutions",
+    "The baseline already includes generic science, infrastructure and four skills; this tests additional structured mechanisms",
+    "More investment does not establish cooperation, welfare improvement or equilibrium",
+    "Feature main effects include changed menus, prompt contents, trajectories and public benefits",
+    "Hosted model snapshots and exact provider billing are not controlled. This is a bundle intervention, not a separate estimate for each feature."
+  ],
+  "optionalFactorial": {
+    "status": "separate-not-launched",
+    "seeds": 8,
+    "climates": 2,
+    "arms": 8,
+    "days": 30,
+    "residents": 4,
+    "maxMainDecisions": 46080
+  },
+  "amendmentBeforeCollection": [
+    "Matched structured recent-action feedback across both arms; preserves baseline physical transitions",
+    "Finalized bounded usage accounting and failure/resume limits before any calibration/main inference"
+  ]
+}
