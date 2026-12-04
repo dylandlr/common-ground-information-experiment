@@ -1,0 +1,155 @@
+{
+  "ruleVersion": 1,
+  "attempts": [
+    {
+      "seed": 610000001,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000002,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000003,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000004,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000005,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000006,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000007,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610000008,
+      "stratum": "food-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001001,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001002,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001003,
+      "stratum": "energy-risk",
+      "accepted": false,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001004,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001005,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001006,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001007,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001008,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610001009,
+      "stratum": "energy-risk",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002001,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002002,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002003,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002004,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002005,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002006,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002007,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    },
+    {
+      "seed": 610002008,
+      "stratum": "safe-exchange",
+      "accepted": true,
+      "maxShifts": 60
+    }
+  ]
+}

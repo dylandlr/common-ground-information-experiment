@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "networkCalls": 0,
+  "mockCalls": 2,
+  "checks": [
+    "strict request settings",
+    "returned-model capture",
+    "durable acceptance",
+    "resume skips accepted trials",
+    "invalid action preserved without substitution",
+    "no retry for invalid action",
+    "attempt budget",
+    "unknown in-flight stop",
+    "duplicate accepted protection",
+    "credential-free ledger"
+  ]
+}
